@@ -7,6 +7,8 @@ submission 'Generative Artificial Intelligence for Process Mining: A Structured 
 ![Zotero.jpg](Zotero.jpg)
 
 
-[Link to the complete Zotero library (read only)]()\
-[Link to the Forward Search library (read only)]()\
-[Link to the Backward Search library (read only)]()\
+[Link to the complete Zotero library (read only)](https://www.zotero.org/groups/6389983/literature_review_genai_in_pm/library)
+
+[Download the final set of 112 papers as a BibTeX file](Bitex_Export/112_Final_Papers.bib)
+
+Please find the accompanying community plattform [here](https://yorckz.github.io/GenAI-in-Process-Mining-Repository/).
