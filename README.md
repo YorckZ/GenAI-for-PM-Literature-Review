@@ -16,4 +16,6 @@ We used the search string:
 
 [Download the final set of 112 papers as a BibTeX file](Bitex_Export/112_Final_Papers.bib)
 
+A documentation of the conducted search can be found [here](Search_Strings/Search.md).
+
 Please find the accompanying community plattform [here](https://yorckz.github.io/GenAI-in-Process-Mining-Repository/).
